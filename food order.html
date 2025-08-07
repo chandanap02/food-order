@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poshan Daan - Healthy Cloud Kitchen</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .nutrition-input::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 20px;
+            height: 20px;
+            background: #4CAF50;
+            cursor: pointer;
+            border-radius: 50%;
+        }
+
+        .nutrition-input::-moz-range-thumb {
+            width: 20px;
+            height: 20px;
+            background: #4CAF50;
+            cursor: pointer;
+            border-radius: 50%;
+        }
+
+        .menu-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .selected {
+            border: 3px solid #4CAF50;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Header Section -->
+    <header class="bg-white shadow-md">
+        <div class="container mx-auto px-4 py-6">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center">
+                    <img src="logo.jpg" alt="Millet Magic logo featuring a stylized grain of millet with leaf motif in green and gold colors" class="h-12 w-12 mr-3">
+                    <h1 class="text-2xl font-bold text-green-700">Poshan Daan</h1>
+                </div>
+                <nav>
+                    <ul class="flex space-x-6">
+                        <li><a href="#menu" class="text-gray-700 hover:text-green-600 font-medium">Menu</a></li>
+                        <li><a href="#customize" class="text-gray-700 hover:text-green-600 font-medium">Customize</a></li>
+                        <li><a href="#about" class="text-gray-700 hover:text-green-600 font-medium">About</a></li>
+                        <li><button class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-full">Order Now</button></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-green-50 py-16">
+        <div class="container mx-auto px-4 flex items-center">
+            <div class="w-1/2 pr-10">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Healthy Meals Made With 100% Millets</h2>
+                <p class="text-gray-600 mb-6">Customize your meals to match your exact nutritional needs without compromising on taste.</p>
+                <div class="flex space-x-4">
+                    <button class="bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-full font-medium">Browse Menu</button>
+                    <button class="border-2 border-green-600 text-green-600 hover:bg-green-50 px-6 py-3 rounded-full font-medium">Learn More</button>
+                </div>
+            </div>
+            <div class="w-1/2">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/0653d516-af67-4e80-bf22-4eab74377ac6.png" alt="Variety of millet-based dishes arranged artistically including bowls, salads, and baked goods, colorful and fresh presentation" class="rounded-lg shadow-xl">
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Our Millets Specialties</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Item 4 -->
+                <div class="menu-item bg-white rounded-lg overflow-hidden shadow-md transition duration-300">
+                    <div class="relative">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/39a70470-1670-4bed-bd3c-e1b3718071f9.png" alt="Millet burger with whole grain bun, vegetable patty and fresh toppings" class="w-full h-64 object-cover">
+                        <span class="absolute top-3 right-3 bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium">New</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Millet Burger</h3>
+                        <p class="text-gray-600 mb-4">100% millet bun with vegetable patty, fresh veggies and special sauce.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-bold text-green-700">₹180</span>
+                            <button class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-full text-sm">Customize</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="menu-item bg-white rounded-lg overflow-hidden shadow-md transition duration-300">
+                    <div class="relative">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/da13b40b-0ece-4a02-8d95-deed1baf3a21.png" alt="Stir-fried millet noodles with colorful vegetables in wok" class="w-full h-64 object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Millet Noodles</h3>
+                        <p class="text-gray-600 mb-4">Choose your base millet (foxtail, barnyard or little) with stir-fried veggies.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-bold text-green-700">₹200</span>
+                            <button class="bg-green-600 hover:bg-green-7 00 text-white px-4 py-2 rounded-full text-sm">Customize</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 1 -->
+                <div class="menu-item bg-white rounded-lg overflow-hidden shadow-md transition duration-300">
+                    <div class="relative">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/04285022-844d-4ad5-9d3b-f530c8eb233a.png" alt="Foxtail millet bowl with roasted vegetables, chickpeas, and turmeric dressing, served in earthware bowl" class="w-full h-64 object-cover">
+                        <span class="absolute top-3 right-3 bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium">Best Seller</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Foxtail Power Bowl</h3>
+                        <p class="text-gray-600 mb-4">Foxtail millet with roasted seasonal veggies, chickpeas, and turmeric dressing.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-bold text-green-700">₹220</span>
+                            <button class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-full text-sm">Customize</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="menu-item bg-white rounded-lg overflow-hidden shadow-md transition duration-300">
+                    <div class="relative">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/2dac3c9d-6655-43ac-b426-34922e9b8b0a.png" alt="Barnyard millet salad with quinoa, spinach, cherry tomatoes, avocado and lemon vinaigrette in clear glass bowl" class="w-full h-64 object-cover">
+                        <span class="absolute top-3 right-3 bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-sm font-medium">New</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Barnyard Super Salad</h3>
+                        <p class="text-gray-600 mb-4">Barnyard millet with quinoa, fresh greens, avocado, and lemon dressing.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-bold text-green-700">₹250</span>
+                            <button class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-full text-sm">Customize</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="menu-item bg-white rounded-lg overflow-hidden shadow-md transition duration-300">
+                    <div class="relative">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/8f1f8bcf-4fe9-44e2-bf05-256aa5732864.png" alt="Little millet biryani with colorful vegetables, saffron strands and mint garnish served in copper pot" class="w-full h-64 object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Little Millet Biryani</h3>
+                        <p class="text-gray-600 mb-4">Flavorful little millet biryani with assorted vegetables and aromatic spices.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-bold text-green-700">₹280</span>
+                            <button class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-full text-sm">Customize</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customization Section -->
+    <section id="customize" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-4">Customize Your Meal</h2>
+            <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">Tell us exactly what you need and we'll prepare your perfect millet meal.</p>
+            
+            <div class="bg-white rounded-xl shadow-lg p-8 max-w-4xl mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Meal Selection -->
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">1. Choose Your Base Meal</h3>
+                        <div class="space-y-4">
+                            <div class="border-2 rounded-lg p-4 cursor-pointer hover:border-green-300 transition meal-option">
+                                <div class="flex items-center">
+                                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/6f8bd64c-7398-4d29-9094-3edd464f86ba.png" alt="Millet burger with whole grain bun" class="h-16 w-16 rounded-full mr-4">
+                                    <div>
+                                        <h4 class="font-bold text-gray-800 mb-1">Millet Burger</h4>
+                                        <p class="text-sm text-gray-600">100% millet bun</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="border-2 rounded-lg p-4 cursor-pointer hover:border-green-300 transition meal-option">
+                                <div class="flex items-center">
+                                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/a48b481e-5042-4076-b225-efdeaa13cb2d.png" alt="Millet noodles with vegetables" class="h-16 w-16 rounded-full mr-4">
+                                    <div>
+                                        <h4 class="font-bold text-gray-800 mb-1">Millet Noodles</h4>
+                                        <p class="text-sm text-gray-600">Choose your base millet</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="border-2 rounded-lg p-4 cursor-pointer hover:border-green-300 transition meal-option">
+                                <div class="flex items-center">
+                                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/8c689657-3194-477e-9a98-23c0d39222e3.png" alt="Foxtail millet grain close up showing its golden color and texture" class="h-16 w-16 rounded-full mr-4">
+                                    <div>
+                                        <h4 class="font-bold text-gray-800 mb-1">Foxtail Power Bowl</h4>
+                                        <p class="text-sm text-gray-600">Light and nutty flavor</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="border-2 rounded-lg p-4 cursor-pointer hover:border-green-300 transition meal-option">
+                                <div class="flex items-center">
+                                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/2d1c568f-c2d7-493b-86b3-f55d62ef3f4b.png" alt="Barnyard millet grains with their distinctive shape and color variations" class="h-16 w-16 rounded-full mr-4">
+                                    <div>
+                                        <h4 class="font-bold text-gray-800 mb-1">Barnyard Super Salad</h4>
+                                        <p class="text-sm text-gray-600">Rich in fiber and iron</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="border-2 rounded-lg p-4 cursor-pointer hover:border-green-300 transition meal-option">
+                                <div class="flex items-center">
+                                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/7c83b1cf-da1b-4379-90e2-87a5d866930c.png" alt="Little millet grains showing their small round shape and cream color" class="h-16 w-16 rounded-full mr-4">
+                                    <div>
+                                        <h4 class="font-bold text-gray-800 mb-1">Little Millet Biryani</h4>
+                                        <p class="text-sm text-gray-600">Aromatic and flavorful</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Nutrition Targets -->
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">2. Set Your Nutrition Goals</h3>
+                        
+                        <div class="space-y-6">
+                            <!-- Calories -->
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <label for="calories" class="font-medium text-gray-700">Calories (kcal)</label>
+                                    <span id="calories-value" class="font-bold text-green-700">400</span>
+                                </div>
+                                <input type="range" id="calories" min="200" max="800" value="400" step="50" class="w-full nutrition-input">
+                                <div class="flex justify-between text-xs text-gray-500 mt-1">
+                                    <span>200</span>
+                                    <span>500</span>
+                                    <span>800</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Protein -->
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <label for="protein" class="font-medium text-gray-700">Protein (g)</label>
+                                    <span id="protein-value" class="font-bold text-green-700">20</span>
+                                </div>
+                                <input type="range" id="protein" min="5" max="40" value="20" step="5" class="w-full nutrition-input">
+                                <div class="flex justify-between text-xs text-gray-500 mt-1">
+                                    <span>5</span>
+                                    <span>20</span>
+                                    <span>40</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Carbs -->
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <label for="carbs" class="font-medium text-gray-700">Carbs (g)</label>
+                                    <span id="carbs-value" class="font-bold text-green-700">50</span>
+                                </div>
+                                <input type="range" id="carbs" min="20" max="100" value="50" step="5" class="w-full nutrition-input">
+                                <div class="flex justify-between text-xs text-gray-500 mt-1">
+                                    <span>20</span>
+                                    <span>60</span>
+                                    <span>100</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Fats -->
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <label for="fats" class="font-medium text-gray-700">Fats (g)</label>
+                                    <span id="fats-value" class="font-bold text-green-700">15</span>
+                                </div>
+                                <input type="range" id="fats" min="5" max="35" value="15" step="5" class="w-full nutrition-input">
+                                <div class="flex justify-between text-xs text-gray-500 mt-1">
+                                    <span>5</span>
+                                    <span>20</span>
+                                    <span>35</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Add-ons Section -->
+                <div class="mt-12">
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">3. Extra Add-ons (+₹20-₹50)</h3>
+                    
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                        <div class="add-on-option p-3 border rounded-lg cursor-pointer hover:border-green-300 transition">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/6e5cfa8c-2bf9-4f8a-8c65-112fb9759234.png" alt="Fresh sweet corn kernels in bowl" class="h-16 w-16 mx-auto mb-2 rounded-full">
+                            <p class="text-center font-medium">Sweet Corn</p>
+                            <p class="text-center text-sm text-gray-600">+₹20</p>
+                        </div>
+                        
+                        <div class="add-on-option p-3 border rounded-lg cursor-pointer hover:border-green-300 transition">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/cb0b58fc-429a-4472-98ba-99b855d55bcb.png" alt="Juicy grilled chicken pieces" class="h-16 w-16 mx-auto mb-2 rounded-full">
+                            <p class="text-center font-medium">Grilled Chicken</p>
+                            <p class="text-center text-sm text-gray-600">+₹50</p>
+                        </div>
+                        
+                        <div class="add-on-option p-3 border rounded-lg cursor-pointer hover:border-green-300 transition">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/baaa341c-f2ea-449b-bc8d-da02258e74a0.png" alt="Perfectly boiled egg cut in half" class="h-16 w-16 mx-auto mb-2 rounded-full">
+                            <p class="text-center font-medium">Boiled Egg</p>
+                            <p class="text-center text-sm text-gray-600">+₹25</p>
+                        </div>
+                        
+                        <div class="add-on-option p-3 border rounded-lg cursor-pointer hover:border-green-300 transition">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/756a4cc5-7420-4987-8a9a-d09b1c6c5861.png" alt="Assorted roasted nuts in bowl" class="h-16 w-16 mx-auto mb-2 rounded-full">
+                            <p class="text-center font-medium">Roasted Nuts</p>
+                            <p class="text-center text-sm text-gray-600">+₹30</p>
+                        </div>
+                        <div class="add-on-option p-3 border rounded-lg cursor-pointer hover:border-green-300 transition">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/229e4bd3-465b-432c-a724-e5310a4af186.png" alt="Roasted paneer cubes on wooden skewers with fresh herbs" class="h-16 w-16 mx-auto mb-2 rounded-full">
+                            <p class="text-center font-medium">Paneer</p>
+                            <p class="text-center text-sm text-gray-600">+₹30</p>
+                        </div>
+                        
+                        <div class="add-on-option p-3 border rounded-lg cursor-pointer hover:border-green-300 transition">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/59d23fd7-ae64-4112-89da-cf4ebfb4740b.png" alt="Fresh avocado slices arranged in circular pattern on cutting board" class="h-16 w-16 mx-auto mb-2 rounded-full">
+                            <p class="text-center font-medium">Avocado</p>
+                            <p class="text-center text-sm text-gray-600">+₹40</p>
+                        </div>
+                        
+                        <div class="add-on-option p-3 border rounded-lg cursor-pointer hover:border-green-300 transition">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/7a9402bf-eb75-4ff8-b410-fd5a8356c3b8.png" alt="Chia seeds sprinkled on white surface showing texture and variety" class="h-16 w-16 mx-auto mb-2 rounded-full">
+                            <p class="text-center font-medium">Chia Seeds</p>
+                            <p class="text-center text-sm text-gray-600">+₹20</p>
+                        </div>
+                        
+                        <div class="add-on-option p-3 border rounded-lg cursor-pointer hover:border-green-300 transition">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/f9f40628-1b04-4e70-8f12-bcd927fff434.png" alt="Freshly cut mango pieces with colorful pepper and lime garnish" class="h-16 w-16 mx-auto mb-2 rounded-full">
+                            <p class="text-center font-medium">Fresh Mango</p>
+                            <p class="text-center text-sm text-gray-600">+₹30</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-12">
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">4. Special Instructions</h3>
+                    <textarea placeholder="Any special requests? Less spicy, extra dressing, etc." class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-green-300 focus:border-green-300"></textarea>
+                </div>
+                
+                <div class="mt-8 flex justify-between items-center">
+                    <div>
+                        <h4 class="font-bold text-gray-800">Estimated Price:</h4>
+                        <p class="text-2xl font-bold text-green-700">₹250</p>
+                    </div>
+                    <button class="bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-full font-medium">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="w-full md:w-1/2 mb-8 md:mb-0 md:pr-10">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/fdf67139-a27a-4c7f-ae44-11a87eb3ce6b.png" alt="Chef preparing millet dishes in modern kitchen with fresh ingredients" class="rounded-lg shadow-lg">
+                </div>
+                <div class="w-full md:w-1/2">
+                    <h2 class="text-3xl font-bold text-gray-800 mb-4">Why Choose Poshan Daan?</h2>
+                    <p class="text-gray-600 mb-6">At Poshan Daan, we transform ancient millets into modern delicacies. From burgers to noodles, we offer complete customization of your nutritionally balanced meals made exclusively with millets - nature's superfood packed with protein, fiber and essential nutrients.</p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="bg-green-100 rounded-full p-2 mr-4">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-green-600" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-gray-800 mb-1">Nutritionally Balanced</h3>
+                                <p class="text-gray-600 text-sm">Every meal is crafted to meet your specific macros and micro-nutrient needs.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-green-100 rounded-full p-2 mr-4">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-green-600" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-gray-800 mb-1">Gluten-Free</h3>
+                                <p class="text-gray-600 text-sm">All our dishes are naturally gluten-free, made from ancient millet varieties.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-green-100 rounded-full p-2 mr-4">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-green-600" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-gray-800 mb-1">Farm Fresh</h3>
+                                <p class="text-gray-600 text-sm">We source millets directly from organic farmers across India.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-10">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Poshan Daan</h3>
+                    <p class="text-gray-300">Healthy, customizable millet meals for complete nourishment.</p>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-white">Home</a></li>
+                        <li><a href="#menu" class="text-gray-300 hover:text-white">Menu</a></li>
+                        <li><a href="#customize" class="text-gray-300 hover:text-white">Customize</a></li>
+                        <li><a href="#about" class="text-gray-300 hover:text-white">About</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Contact</h3>
+                    <ul class="space-y-2">
+                        <li class="text-gray-300">+91 9876543210</li>
+                        <li class="text-gray-300">hello@milletmagic.com</li>
+                        <li class="text-gray-300">Bangalore, India</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Follow Us</h3>
+                    <div class="flex space-x-4">
+                        <a href="#">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/58ab7836-4ce1-4068-b054-9372a6a9943f.png" alt="Facebook logo icon in blue color" class="h-10 w-10 rounded-full">
+                        </a>
+                        <a href="#">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/0f8c75da-7fa7-4dde-bca7-da7dc8973214.png" alt="Instagram logo icon in gradient purple and pink colors" class="h-10 w-10 rounded-full">
+                        </a>
+                        <a href="#">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/458d2d0d-b389-465c-9593-cb09d92f0030.png" alt="Twitter logo icon in blue color" class="h-10 w-10 rounded-full">
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-10 pt-6 text-center text-gray-400">
+                <p>&copy; 2023 Poshan Daan. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Update nutrition value displays when sliders move
+        document.getElementById('calories').addEventListener('input', function() {
+            document.getElementById('calories-value').textContent = this.value;
+        });
+        
+        document.getElementById('protein').addEventListener('input', function() {
+            document.getElementById('protein-value').textContent = this.value;
+        });
+        
+        document.getElementById('carbs').addEventListener('input', function() {
+            document.getElementById('carbs-value').textContent = this.value;
+        });
+        
+        document.getElementById('fats').addEventListener('input', function() {
+            document.getElementById('fats-value').textContent = this.value;
+        });
+        
+        // Meal selection logic
+        const mealOptions = document.querySelectorAll('.meal-option');
+        mealOptions.forEach(option => {
+            option.addEventListener('click', function() {
+                mealOptions.forEach(opt => opt.classList.remove('selected', 'border-green-600'));
+                this.classList.add('selected', 'border-green-600');
+            });
+        });
+        
+        // Add-on selection logic
+        const addOnOptions = document.querySelectorAll('.add-on-option');
+        addOnOptions.forEach(option => {
+            option.addEventListener('click', function() {
+                this.classList.toggle('selected');
+                this.classList.toggle('border-green-600');
+                this.classList.toggle('bg-green-50');
+            });
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
